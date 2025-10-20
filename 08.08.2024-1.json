@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Malone",
+    "age": 13,
+    "address": {
+        "street": "Baxter Viaduct",
+        "city": "Romeroview",
+        "state": "Massachusetts",
+        "zip": "88657"
+    },
+    "contact": {
+        "phone": "+1-321-737-8717x4423",
+        "servicePhone": "800715429"
+    },
+    "birthday": "2012-08-08",
+    "ip": "43.30.134.35",
+    "foo": "bar",
+    "profile": {
+        "about": "Evidence go around material argue. Both budget allow dark. Visit throw total morning.\nBeautiful respond run work over people receive.\nDiscussion exactly sell last network whole major.",
+        "bio": "Feeling truth ball weight. Hand star hold response travel. Choose kid west then southern even plant.\nMember character benefit player even list sign. Do reflect recognize myself. Sit two shake."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
