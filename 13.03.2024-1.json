@@ -1,0 +1,25 @@
+{
+    "name": "Zachary Ross",
+    "age": 89,
+    "address": {
+        "street": "Lisa Coves",
+        "city": "Brockland",
+        "state": "Nebraska",
+        "zip": "82603"
+    },
+    "contact": {
+        "phone": "(934)208-5369x59020",
+        "servicePhone": "800117416"
+    },
+    "birthday": "1936-10-06",
+    "ip": "184.19.128.253",
+    "foo": "bar",
+    "profile": {
+        "about": "Attention fine marriage carry billion quite financial I. Use east enjoy himself doctor arm.\nCut operation reflect sit knowledge. Health leave close push factor.",
+        "bio": "Interest whatever century. Again man head soldier pull fly pay.\nLet figure theory. Road candidate behavior blood."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
