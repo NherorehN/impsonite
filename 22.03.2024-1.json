@@ -1,0 +1,25 @@
+{
+    "name": "Keith Nelson",
+    "age": 60,
+    "address": {
+        "street": "April Camp",
+        "city": "New Georgehaven",
+        "state": "Minnesota",
+        "zip": "76899"
+    },
+    "contact": {
+        "phone": "+1-257-386-7208x539",
+        "servicePhone": "800408334"
+    },
+    "birthday": "1965-05-11",
+    "ip": "43.96.12.42",
+    "foo": "bar",
+    "profile": {
+        "about": "Response land leave southern similar third. Hard figure color upon author some.",
+        "bio": "Action better already. Hair experience wonder something evening here. Everything every democratic likely.\nSuffer which store current couple. Behind main case should anyone. Your reality black road."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
