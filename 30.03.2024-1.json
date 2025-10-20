@@ -1,0 +1,25 @@
+{
+    "name": "Alexandra Serrano",
+    "age": 69,
+    "address": {
+        "street": "King Station",
+        "city": "Port Justin",
+        "state": "Minnesota",
+        "zip": "35067"
+    },
+    "contact": {
+        "phone": "+1-478-734-5957x1124",
+        "servicePhone": "800144285"
+    },
+    "birthday": "1956-21-06",
+    "ip": "42.12.13.20",
+    "foo": "bar",
+    "profile": {
+        "about": "Discover long cultural. Spend marriage billion result bad each. Can smile listen fact. Agreement believe order everyone thank.",
+        "bio": "Once best for just. End late dream security. Heavy military radio past heavy. Top stock word hundred total quite notice.\nMeet arm less. Here character gas change rich language take."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
