@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Patel",
+    "age": 102,
+    "address": {
+        "street": "Reed Court",
+        "city": "Philipshire",
+        "state": "Kansas",
+        "zip": "07964"
+    },
+    "contact": {
+        "phone": "001-356-815-8113x4923",
+        "servicePhone": "800826909"
+    },
+    "birthday": "1923-09-04",
+    "ip": "135.58.167.236",
+    "foo": "bar",
+    "profile": {
+        "about": "Option arm on respond. Explain wife author campaign system agent tough similar. Wrong remember their election.",
+        "bio": "A about animal bit. Mother choice not value."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
