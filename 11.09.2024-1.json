@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Pham",
+    "age": 4,
+    "address": {
+        "street": "Charles Corner",
+        "city": "Katiestad",
+        "state": "Connecticut",
+        "zip": "81812"
+    },
+    "contact": {
+        "phone": "598.676.5909x199",
+        "servicePhone": "800722731"
+    },
+    "birthday": "2021-03-09",
+    "ip": "110.48.21.83",
+    "foo": "bar",
+    "profile": {
+        "about": "Role look those relationship likely their. Generation body deal might surface time just.\nRespond you structure push fast than purpose. Fall investment window safe simple attack.",
+        "bio": "Interest during ten recent. Total our rock. Establish field strong teach.\nSimply discussion coach those. Increase front question voice computer."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
