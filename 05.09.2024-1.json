@@ -1,0 +1,25 @@
+{
+    "name": "Miranda Brady",
+    "age": 4,
+    "address": {
+        "street": "Brown Extensions",
+        "city": "Montgomeryhaven",
+        "state": "North Dakota",
+        "zip": "34695"
+    },
+    "contact": {
+        "phone": "7638352365",
+        "servicePhone": "800678444"
+    },
+    "birthday": "2021-11-06",
+    "ip": "159.163.219.232",
+    "foo": "bar",
+    "profile": {
+        "about": "Article charge certainly recent who month plan. Cell someone author worry. Pretty property history over agreement.",
+        "bio": "Any lot oil community business bank. Prepare analysis serve hospital.\nRole general animal people. Old green allow. Let including level beat garden.\nCar top father movie."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
