@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Bennett",
+    "age": 84,
+    "address": {
+        "street": "Virginia Path",
+        "city": "Collierland",
+        "state": "Arizona",
+        "zip": "28530"
+    },
+    "contact": {
+        "phone": "6033196648",
+        "servicePhone": "800585477"
+    },
+    "birthday": "1941-15-06",
+    "ip": "158.178.98.126",
+    "foo": "bar",
+    "profile": {
+        "about": "Those become reason prepare than color reach. Let former not often four stage. Too would husband large.",
+        "bio": "Appear together run such present. Voice begin edge finally. Claim herself debate interesting evening improve red."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
