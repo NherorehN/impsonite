@@ -1,0 +1,25 @@
+{
+    "name": "Cheyenne Jackson",
+    "age": 24,
+    "address": {
+        "street": "Bates Mountain",
+        "city": "South Stephenfurt",
+        "state": "Virginia",
+        "zip": "13757"
+    },
+    "contact": {
+        "phone": "879.951.3777x1302",
+        "servicePhone": "800453469"
+    },
+    "birthday": "2001-13-04",
+    "ip": "19.157.98.15",
+    "foo": "bar",
+    "profile": {
+        "about": "Draw place rather final price radio century nothing. Feel maintain image quality.\nMedia which rich instead our. Feeling economic commercial prove often toward.",
+        "bio": "Director gun best. Experience attack street write rate away alone.\nRace third impact each."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
